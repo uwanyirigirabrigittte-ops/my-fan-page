@@ -1,0 +1,25 @@
+
+
+.aboutContainer {
+  max-width: 600px;         
+  margin: 10vh auto;        
+  padding: 3rem 2rem;       
+    background-color: #ffffff; 
+  border-radius: 16px;      
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08); 
+  text-align: center;       
+  font-family: sans-serif; 
+}
+
+.aboutHeading {
+  font-size: 2.2rem;
+  color: #1a1a1a;
+  margin-bottom: 1rem;     
+}
+
+
+.aboutText {
+  font-size: 1.1rem;
+  color: #555555;
+  line-height: 1.6;        
+}

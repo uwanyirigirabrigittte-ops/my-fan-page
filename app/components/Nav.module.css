@@ -1,0 +1,24 @@
+
+
+.navBar {
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 2.5rem;
+padding: 1.5rem 0;
+margin-bottom: 2rem;
+border-bottom: 1px solid #1E293B;
+}
+
+.navLink {
+font-size: 1.4rem;
+font-weight: 600;
+color: #E2E8F0;
+text-decoration: none;
+transition: all 0.2s ease-in-out;
+}
+
+.navLink:hover {
+color: #FFCC00;
+transform: translateY(-2px);
+}
